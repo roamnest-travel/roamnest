@@ -11,7 +11,7 @@ h1,h2,h3{font-family:Georgia,'Times New Roman',serif;color:var(--green);line-hei
 .brand{display:flex;align-items:center;gap:11px;flex:none}.logo img{width:46px;height:46px;display:block;border-radius:13px}
 .brand-text b{font-family:Georgia,serif;font-size:30px;color:var(--green);letter-spacing:-.5px;line-height:1;display:block}
 .brand-text small{display:block;font-size:10.5px;letter-spacing:1.6px;color:var(--muted);margin-top:3px}
-.links{display:flex;gap:26px;font-weight:700;font-size:15.5px;align-items:center}
+.links{display:flex;gap:19px;font-weight:700;font-size:15px;align-items:center}
 .links a{display:inline-flex;align-items:center;gap:7px;padding:8px 2px;border-bottom:2px solid transparent}
 .links a:hover{color:#1d7a45;border-bottom-color:var(--gold)}
 .nav-actions{display:flex;align-items:center;gap:16px;flex:none}.icon-btn{display:grid;place-items:center;width:40px;height:40px;border-radius:50%}
