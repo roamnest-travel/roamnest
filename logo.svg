@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="RoamNest minimalist logo">
+<rect width="512" height="512" rx="116" fill="#0b2e1f"/>
+<path d="M112 252 L256 128 L400 252" fill="none" stroke="#fbfaf6" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="256" cy="282" r="17" fill="#f2c14e"/>
+<path d="M256 386 C224 348 202 322 202 282 C202 252 226 228 256 228 C286 228 310 252 310 282 C310 322 288 348 256 386Z" fill="none" stroke="#fbfaf6" stroke-width="22" stroke-linejoin="round"/>
+<path d="M132 410 C196 448 316 448 380 410" fill="none" stroke="#c99a2b" stroke-width="20" stroke-linecap="round"/>
+</svg>
